@@ -19,7 +19,7 @@ tokio = { version = "1", features = ["full"] }
 
 # HTTP server
 axum = "0.8"
-tower-http = { version = "0.6", features = ["cors", "trace"] }
+tower-http = { version = "0.7", features = ["cors", "trace"] }
 
 # HTTP client for fetching target servers
 reqwest = { version = "0.12", features = ["json", "rustls-tls", "cookies"], default-features = false }
